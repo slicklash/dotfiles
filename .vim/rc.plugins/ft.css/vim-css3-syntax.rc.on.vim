@@ -1,4 +1,4 @@
-call dein#add('hail2u/vim-css3-syntax', { 'rev': '52be11ebc3e536ace9db7117b4724ec07ec95016', 'on_ft': ['css','scss','sass'] })
+call dein#add('hail2u/vim-css3-syntax', { 'rev': 'bea4ac6eafe1e864645639c68a4ae454f21e08f8', 'on_ft': ['css','scss','sass'] })
 
 augroup filetype_css
   autocmd!

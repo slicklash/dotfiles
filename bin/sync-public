@@ -33,7 +33,7 @@ white_list=('init.vim' 'colors' 'rc.core' 'rc.plugins' 'snippets' 'settings.json
 _sync
 
 from='.zsh/'
-white_list=('rc.core' 'rc.plugins' 'rc.defer')
+white_list=('rc.core' 'rc.plugins' 'rc.defer' 'init.zsh')
 _sync
 
 from='.config/Code/User/'

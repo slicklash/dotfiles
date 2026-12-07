@@ -1,1 +1,1 @@
-call dein#add('vim-jp/vim-vimlparser', { 'rev': '075a4fa4baf221fbbc788d9e8b8624c35c3e8876' })
+call dein#add('vim-jp/vim-vimlparser', { 'rev': '215be72c80a9ca7cb6dd0e8aa78282ad74d95918' })

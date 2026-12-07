@@ -1,6 +1,6 @@
 scriptencoding utf-8
 
-call dein#add('vim-airline/vim-airline', { 'rev': '8dc1bd0a116de527f6bc58c1d04386ba357c624f' })
+call dein#add('vim-airline/vim-airline', { 'rev': '059052c8ed4252e90398271c831a9aafd35a84c9' })
 
 let g:airline_theme = 'dark'
 let g:airline_theme_patch_func = 'MyAirlineThemePatch'

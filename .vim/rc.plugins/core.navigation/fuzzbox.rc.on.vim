@@ -7,7 +7,7 @@ if !empty(missing)
   cquit
 endif
 
-dein#add('vim-fuzzbox/fuzzbox.vim', {'rev': 'a7e3d9e184072a35d81c8f398ff1a41c5f534b22'})
+dein#add('vim-fuzzbox/fuzzbox.vim', {'rev': '1a2c5b0bd322698c88cc0a718af116cac963e101'})
 
 g:fuzzbox_mappings = 0
 g:fuzzbox_dropdown = 1

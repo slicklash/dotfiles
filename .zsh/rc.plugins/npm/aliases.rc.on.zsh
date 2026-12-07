@@ -1,4 +1,5 @@
 alias n='npm'
+alias nb='n run build'
 
 alias ni="n install --no-package-lock"
 

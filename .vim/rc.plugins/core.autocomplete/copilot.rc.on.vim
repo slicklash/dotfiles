@@ -10,7 +10,7 @@ let g:copilot_filetypes = {
 \ 'java': v:false,
 \ 'javascript': v:false,
 \ 'make': v:false,
-\ 'nim': v:false,
+\ 'nim': v:true,
 \ 'python': v:false,
 \ 'robo1': v:false,
 \ 'shell': v:false,

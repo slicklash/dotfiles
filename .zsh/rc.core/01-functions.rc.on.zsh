@@ -128,11 +128,13 @@ function v_encode_max() {
         local output="$2"
         local quality="${3:-24}"
 
+        # good -filter_complex '[0:v:0]scale=-2:720,format=nv12,hwupload=extra_hw_frames=64[vmain]' \
+        # -t 120 \
     ffmpeg -y \
         -init_hw_device vaapi=va:/dev/dri/renderD128 \
         -filter_hw_device va \
         -i "$input" \
-        -filter_complex '[0:v:0]scale=-2:720,format=nv12,hwupload=extra_hw_frames=64[vmain]' \
+        -filter_complex '[0:v:0]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,format=nv12,hwupload=extra_hw_frames=64[vmain]' \
         -map '[vmain]' \
         -map '0:v:1?' \
         -map '0:a:0?' \

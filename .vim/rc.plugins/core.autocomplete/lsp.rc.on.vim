@@ -1,6 +1,6 @@
 vim9script
 
-dein#add('yegappan/lsp', {'rev': 'c741b2f1afb42b9f267824dac4049674908f4a41'})
+dein#add('yegappan/lsp', {'rev': '7d7d11d61dac33af2b011ae173a129d25cc8ac6e'})
 
 # \ 'c': ['ccls', '--log-file=/tmp/ccls.log', '--init={"cacheDirectory":"/home/slicklash/.cache/ccls", "completion": {"filterAndSort": false}}'],
 # \ 'rust': ['rustup', 'run', 'stable', 'rls'],
