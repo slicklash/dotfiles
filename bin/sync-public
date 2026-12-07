@@ -29,7 +29,7 @@ white_list=('ghostty' 'lf' 'keyboard-shortcuts.txt' 'keyboard.vil' 'keyd.conf')
 _sync
 
 from='.vim/'
-white_list=('init.vim' 'colors' 'rc.core' 'rc.plugins' 'snippets' 'settings.json')
+white_list=('init.vim' 'autoload' 'colors' 'rc.core' 'rc.plugins' 'snippets' 'settings.json')
 _sync
 
 from='.zsh/'
